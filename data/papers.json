@@ -23,7 +23,8 @@
   "Visualization": [
    "Node-link diagrams",
    "Dashboards",
-   "SOM and projections"
+   "SOM and projections",
+   "Temporal and flow views"
   ],
   "Interaction": [
    "Static"
@@ -32,7 +33,7 @@
    "Statistical models"
   ],
   "Evaluation": [
-   "None reported"
+   "Case study"
   ],
   "Collaborator": [
    "None reported"
@@ -509,10 +510,12 @@
    "Microprudential supervision and compliance"
   ],
   "Task": [
+   "Systemic risk and contagion",
    "Credit risk and bank supervision"
   ],
   "Data": [
-   "Networks"
+   "Networks",
+   "Text"
   ],
   "Visualization": [
    "Statistical charts"
@@ -724,7 +727,8 @@
   "Analytics": [
    "Anomaly detection",
    "Supervised learning",
-   "Model explanation"
+   "Model explanation",
+   "Rules and scoring"
   ],
   "Evaluation": [
    "Case study",
@@ -822,6 +826,7 @@
   ],
   "Visualization": [
    "Coordinated multiple views",
+   "Temporal and flow views",
    "Multivariate glyphs"
   ],
   "Interaction": [
@@ -1116,10 +1121,14 @@
    "Financial stability monitoring and early warning"
   ],
   "Data": [
-   "Networks"
+   "Networks",
+   "Multivariate indicators"
   ],
   "Visualization": [
-   "Node-link diagrams"
+   "Node-link diagrams",
+   "Coordinated multiple views",
+   "Temporal and flow views",
+   "Maps"
   ],
   "Interaction": [
    "Comparison",
@@ -1168,7 +1177,8 @@
    "On-chain data"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "Temporal and flow views"
   ],
   "Interaction": [
    "Exploration and filtering",
@@ -1178,6 +1188,7 @@
    "Clustering"
   ],
   "Evaluation": [
+   "Case study",
    "Expert interview"
   ],
   "Collaborator": [
@@ -1317,10 +1328,12 @@
    "Crypto-ecosystem monitoring"
   ],
   "Data": [
-   "On-chain data"
+   "On-chain data",
+   "Text"
   ],
   "Visualization": [
    "Coordinated multiple views",
+   "Temporal and flow views",
    "Statistical charts"
   ],
   "Interaction": [
@@ -1328,7 +1341,8 @@
    "Comparison"
   ],
   "Analytics": [
-   "None"
+   "Clustering",
+   "Text mining and language models"
   ],
   "Evaluation": [
    "Expert interview",
@@ -1516,15 +1530,18 @@
   ],
   "Data": [
    "Transactions and payments",
-   "Multivariate indicators"
+   "Accounting records and logs"
   ],
-  "Visualization": [],
+  "Visualization": [
+   "Coordinated multiple views",
+   "SOM and projections"
+  ],
   "Interaction": [
    "Exploration and filtering",
    "Steering models or rules"
   ],
   "Analytics": [
-   "Supervised learning"
+   "Anomaly detection"
   ],
   "Evaluation": [
    "Case study",
@@ -1622,7 +1639,8 @@
   ],
   "Visualization": [
    "Node-link diagrams",
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "Temporal and flow views"
   ],
   "Interaction": [
    "Exploration and filtering",
@@ -1780,10 +1798,10 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Node-link diagrams"
   ],
   "Interaction": [
-   "Exploration and filtering"
+   "Static"
   ],
   "Analytics": [
    "None"
@@ -2290,7 +2308,8 @@
    "Steering models or rules"
   ],
   "Analytics": [
-   "Supervised learning"
+   "Clustering",
+   "Anomaly detection"
   ],
   "Evaluation": [
    "Case study"
@@ -2465,7 +2484,8 @@
    "Exploration and filtering"
   ],
   "Analytics": [
-   "Clustering"
+   "Clustering",
+   "Supervised learning"
   ],
   "Evaluation": [
    "Case study",
@@ -2885,7 +2905,8 @@
    "Text"
   ],
   "Visualization": [
-   "Node-link diagrams"
+   "Node-link diagrams",
+   "Temporal and flow views"
   ],
   "Interaction": [
    "Exploration and filtering"
@@ -3268,7 +3289,7 @@
   "Link": "https://doi.org/10.1109/tvcg.2014.2346913",
   "Section": "",
   "Level": [
-   "Supervision of emerging finance"
+   "Microprudential supervision and compliance"
   ],
   "Task": [
    "Fraud detection and transaction monitoring"
@@ -3522,7 +3543,7 @@
    "Statistical models"
   ],
   "Evaluation": [
-   "None reported"
+   "Case study"
   ],
   "Collaborator": [
    "Regulators and public authorities"
@@ -3807,7 +3828,8 @@
    "Networks"
   ],
   "Visualization": [
-   "Node-link diagrams"
+   "Node-link diagrams",
+   "Temporal and flow views"
   ],
   "Interaction": [
    "Exploration and filtering"
@@ -3850,6 +3872,7 @@
    "Microprudential supervision and compliance"
   ],
   "Task": [
+   "Fraud detection and transaction monitoring",
    "Anti-money laundering and illicit-flow tracing"
   ],
   "Data": [
@@ -4013,13 +4036,15 @@
   ],
   "Visualization": [
    "Node-link diagrams",
+   "Coordinated multiple views",
+   "Temporal and flow views",
    "Matrices and heatmaps"
   ],
   "Interaction": [
    "Exploration and filtering"
   ],
   "Analytics": [
-   "None"
+   "Clustering"
   ],
   "Evaluation": [
    "Case study",
