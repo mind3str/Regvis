@@ -345,52 +345,6 @@
   "ThumbnailFigure": "Fig. 6"
  },
  {
-  "ID": "C01055",
-  "CitationKey": "zhang2025visual",
-  "Title": "Visual Analytics and Visual Audit",
-  "Authors": [
-   "Lu Zhang",
-   "Heejae Lee",
-   "Qi Liu",
-   "Miklos Antal Vasarhelyi"
-  ],
-  "Year": 2025,
-  "Venue": "Journal of Emerging Technologies in Accounting",
-  "DOI": "10.2308/jeta-2022-063",
-  "Link": "https://doi.org/10.2308/jeta-2022-063",
-  "Section": "",
-  "Level": [
-   "Microprudential supervision and compliance"
-  ],
-  "Task": [
-   "Audit, compliance and regulatory reporting"
-  ],
-  "Data": [
-   "Accounting records and logs"
-  ],
-  "Visualization": [
-   "Coordinated multiple views",
-   "Statistical charts"
-  ],
-  "Interaction": [],
-  "Analytics": [
-   "None"
-  ],
-  "Evaluation": [
-   "None reported"
-  ],
-  "Collaborator": [
-   "None reported"
-  ],
-  "Community": [
-   "Finance, economics and accounting"
-  ],
-  "Bibtex": "@article{zhang2025visual, title={{Visual Analytics and Visual Audit}}, volume={22}, ISSN={1558-7940}, DOI={10.2308/jeta-2022-063}, number={1}, journal={Journal of Emerging Technologies in Accounting}, publisher={American Accounting Association}, author={Zhang, Lu and Lee, Heejae and Liu, Qi and Vasarhelyi, Miklos A.}, year={2025}, pages={153–173} }",
-  "Thumbnail": "thumbnails/C01055.png",
-  "ThumbnailSource": "placeholder",
-  "ThumbnailFigure": ""
- },
- {
   "ID": "C02525",
   "CitationKey": "chatzimparmpas2024aiding",
   "Title": "Aiding Humans in Financial Fraud Decision Making: Toward an XAI-Visualization Framework",
@@ -589,50 +543,6 @@
   "Thumbnail": "thumbnails/C02935.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Fig. 9"
- },
- {
-  "ID": "C02887",
-  "CitationKey": "bao2023btc",
-  "Title": "BTC-Shadow: an analysis and visualization system for exposing implicit behaviors in Bitcoin transaction graphs",
-  "Authors": [
-   "Bao Fu Ding",
-   "Wei Ren",
-   "Yuexin Xiang",
-   "Weimao Liu",
-   "Tianqing Zhu",
-   "Yi Cheng Ren",
-   "Kim‐Kwang Raymond Choo"
-  ],
-  "Year": 2023,
-  "Venue": "Frontiers of Computer Science",
-  "DOI": "10.1007/s11704-023-2531-0",
-  "Link": "https://doi.org/10.1007/s11704-023-2531-0",
-  "Section": "",
-  "Level": [
-   "Supervision of emerging finance"
-  ],
-  "Task": [
-   "Anti-money laundering and illicit-flow tracing"
-  ],
-  "Data": [
-   "Networks"
-  ],
-  "Visualization": [],
-  "Interaction": [],
-  "Analytics": [],
-  "Evaluation": [
-   "None reported"
-  ],
-  "Collaborator": [
-   "None reported"
-  ],
-  "Community": [
-   "Other computing"
-  ],
-  "Bibtex": "@article{bao2023btc, title={{BTC-Shadow: an analysis and visualization system for exposing implicit behaviors in Bitcoin transaction graphs}}, volume={17}, ISSN={2095-2236}, DOI={10.1007/s11704-023-2531-0}, number={6}, journal={Frontiers of Computer Science}, publisher={Springer Science and Business Media LLC}, author={Bao, Ding and Ren, Wei and Xiang, Yuexin and Liu, Weimao and Zhu, Tianqing and Ren, Yi and Choo, Kim-Kwang Raymond}, year={2023} }",
-  "Thumbnail": "thumbnails/C02887.png",
-  "ThumbnailSource": "placeholder",
-  "ThumbnailFigure": ""
  },
  {
   "ID": "C02772",
@@ -1000,50 +910,6 @@
   "Thumbnail": "thumbnails/C03208.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Fig. 1"
- },
- {
-  "ID": "C03043",
-  "CitationKey": "cheng2022regulating",
-  "Title": "Regulating systemic crises: Stemming the contagion risk in networked-loans through deep graph learning",
-  "Authors": [
-   "Dawei Cheng",
-   "Zhibin Niu",
-   "Jie Li",
-   "Changjun Jiang"
-  ],
-  "Year": 2022,
-  "Venue": "IEEE Transactions on Knowledge and Data Engineering",
-  "DOI": "10.1109/tkde.2022.3162339",
-  "Link": "https://doi.org/10.1109/tkde.2022.3162339",
-  "Section": "",
-  "Level": [
-   "Microprudential supervision and compliance"
-  ],
-  "Task": [
-   "Systemic risk and contagion"
-  ],
-  "Data": [
-   "Networks"
-  ],
-  "Visualization": [],
-  "Interaction": [],
-  "Analytics": [
-   "Supervised learning"
-  ],
-  "Evaluation": [
-   "Case study",
-   "User study"
-  ],
-  "Collaborator": [
-   "Regulators and public authorities"
-  ],
-  "Community": [
-   "Other computing"
-  ],
-  "Bibtex": "@article{cheng2022regulating, title={{Regulating systemic crises: Stemming the contagion risk in networked-loans through deep graph learning}}, ISSN={2326-3865}, DOI={10.1109/tkde.2022.3162339}, journal={IEEE Transactions on Knowledge and Data Engineering}, publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Cheng, Dawei and Niu, Zhibin and Li, Jie and Jiang, Changjun}, year={2022}, pages={1–1} }",
-  "Thumbnail": "thumbnails/C03043.png",
-  "ThumbnailSource": "pdf",
-  "ThumbnailFigure": "Fig. 6"
  },
  {
   "ID": "C02975",
@@ -3374,50 +3240,6 @@
   "ThumbnailFigure": "Fig. 3"
  },
  {
-  "ID": "C04218",
-  "CitationKey": "sarlin2013data",
-  "Title": "Data and dimension reduction for visual financial performance analysis",
-  "Authors": [
-   "Peter Sarlin"
-  ],
-  "Year": 2013,
-  "Venue": "Information Visualization",
-  "DOI": "10.1177/1473871613504102",
-  "Link": "https://doi.org/10.1177/1473871613504102",
-  "Section": "",
-  "Level": [
-   "Microprudential supervision and compliance"
-  ],
-  "Task": [
-   "Credit risk and bank supervision"
-  ],
-  "Data": [
-   "Multivariate indicators"
-  ],
-  "Visualization": [
-   "SOM and projections"
-  ],
-  "Interaction": [
-   "Static"
-  ],
-  "Analytics": [
-   "Clustering"
-  ],
-  "Evaluation": [
-   "Case study"
-  ],
-  "Collaborator": [
-   "None reported"
-  ],
-  "Community": [
-   "Visualization"
-  ],
-  "Bibtex": "@article{sarlin2013data, title={{Data and dimension reduction for visual financial performance analysis}}, volume={14}, ISSN={1473-8724}, DOI={10.1177/1473871613504102}, number={2}, journal={Information Visualization}, publisher={SAGE Publications}, author={Sarlin, Peter}, year={2013}, pages={148–167} }",
-  "Thumbnail": "thumbnails/C04218.png",
-  "ThumbnailSource": "figure image",
-  "ThumbnailFigure": "Fig. 2"
- },
- {
   "ID": "C04217",
   "CitationKey": "sarlin2013decomposing",
   "Title": "Decomposing the global financial crisis: A Self-Organizing Time Map",
@@ -3555,56 +3377,6 @@
   "Thumbnail": "thumbnails/C04197.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Dashboard, panels A–B"
- },
- {
-  "ID": "C04192",
-  "CitationKey": "vonlandesberger2013visual",
-  "Title": "Visual analysis of contagion in networks",
-  "Authors": [
-   "Tatiana von Landesberger",
-   "Simon Diel",
-   "Sebastian Bremm",
-   "Dieter W. Fellner"
-  ],
-  "Year": 2013,
-  "Venue": "Information Visualization",
-  "DOI": "10.1177/1473871613487087",
-  "Link": "https://doi.org/10.1177/1473871613487087",
-  "Section": "",
-  "Level": [
-   "Macroprudential oversight"
-  ],
-  "Task": [
-   "Systemic risk and contagion"
-  ],
-  "Data": [
-   "Networks"
-  ],
-  "Visualization": [
-   "Node-link diagrams",
-   "Coordinated multiple views"
-  ],
-  "Interaction": [
-   "Comparison",
-   "What-if simulation"
-  ],
-  "Analytics": [
-   "Graph mining",
-   "Statistical models"
-  ],
-  "Evaluation": [
-   "Case study"
-  ],
-  "Collaborator": [
-   "None reported"
-  ],
-  "Community": [
-   "Visualization"
-  ],
-  "Bibtex": "@article{vonlandesberger2013visual, title={{Visual analysis of contagion in networks}}, volume={14}, ISSN={1473-8724}, DOI={10.1177/1473871613487087}, number={2}, journal={Information Visualization}, publisher={SAGE Publications}, author={Von Landesberger, Tatiana and Diel, Simon and Bremm, Sebastian and Fellner, Dieter W}, year={2013}, pages={93–110} }",
-  "Thumbnail": "thumbnails/C04192.png",
-  "ThumbnailSource": "figure image",
-  "ThumbnailFigure": "Fig. 4"
  },
  {
   "ID": "C04244",
@@ -3981,6 +3753,7 @@
   ],
   "Visualization": [
    "Node-link diagrams",
+   "Coordinated multiple views",
    "Temporal and flow views",
    "Matrices and heatmaps"
   ],
@@ -3988,10 +3761,11 @@
    "Exploration and filtering"
   ],
   "Analytics": [
-   "None"
+   "Clustering"
   ],
   "Evaluation": [
-   "Case study"
+   "Case study",
+   "Expert interview"
   ],
   "Collaborator": [
    "Financial institutions"
@@ -4060,54 +3834,5 @@
   "Thumbnail": "thumbnails/C04393.png",
   "ThumbnailSource": "panels",
   "ThumbnailFigure": "Fig. 2"
- },
- {
-  "ID": "C04540",
-  "CitationKey": "kirkland1999nasd",
-  "Title": "The NASD Regulation Advanced-Detection System (ADS)",
-  "Authors": [
-   "J. Dale Kirkland",
-   "Ted E. Senator",
-   "James J. Hayden",
-   "Tom Dybala",
-   "Henry G. Goldberg",
-   "Ping Shyr"
-  ],
-  "Year": 1999,
-  "Venue": "AI Magazine",
-  "DOI": "10.1609/aimag.v20i1.1440",
-  "Link": "https://doi.org/10.1609/aimag.v20i1.1440",
-  "Section": "",
-  "Level": [
-   "Microprudential supervision and compliance"
-  ],
-  "Task": [
-   "Market surveillance and manipulation"
-  ],
-  "Data": [
-   "Transactions and payments",
-   "Market time series"
-  ],
-  "Visualization": [],
-  "Interaction": [
-   "Exploration and filtering"
-  ],
-  "Analytics": [
-   "Graph mining",
-   "Rules and scoring"
-  ],
-  "Evaluation": [
-   "Case study"
-  ],
-  "Collaborator": [
-   "Regulators and public authorities"
-  ],
-  "Community": [
-   "Other computing"
-  ],
-  "Bibtex": "@article{kirkland1999nasd,\n  title={The nasd regulation advanced-detection system (ads)},\n  author={Kirkland, J Dale and Senator, Ted E and Hayden, James J and Dybala, Tomasz and Goldberg, Henry G and Shyr, Ping},\n  journal={AI Magazine},\n  volume={20},\n  number={1},\n  pages={55},\n  year={1999},\n  doi = {10.1609/aimag.v20i1.1440}\n}",
-  "Thumbnail": "thumbnails/C04540.png",
-  "ThumbnailSource": "pdf",
-  "ThumbnailFigure": "Fig. 4 (IAAI-98 version)"
  }
 ]
