@@ -1990,7 +1990,8 @@
    "Temporal and flow views"
   ],
   "Interaction": [
-   "Exploration and filtering"
+   "Exploration and filtering",
+   "Steering models or rules"
   ],
   "Analytics": [
    "Graph mining"
