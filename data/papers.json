@@ -69,12 +69,16 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Dashboards"
+   "Dashboards",
+   "Maps",
+   "Statistical charts"
   ],
   "Interaction": [
    "Exploration and filtering"
   ],
-  "Analytics": [],
+  "Analytics": [
+   "None"
+  ],
   "Evaluation": [
    "Case study"
   ],
@@ -173,7 +177,9 @@
    "Market time series"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "Temporal and flow views",
+   "Statistical charts"
   ],
   "Interaction": [
    "Exploration and filtering",
@@ -326,7 +332,9 @@
   "Visualization": [
    "Statistical charts"
   ],
-  "Interaction": [],
+  "Interaction": [
+   "Static"
+  ],
   "Analytics": [
    "Supervised learning"
   ],
@@ -418,7 +426,9 @@
   "Data": [
    "On-chain data"
   ],
-  "Visualization": [],
+  "Visualization": [
+   "Temporal and flow views"
+  ],
   "Interaction": [
    "Exploration and filtering"
   ],
@@ -678,7 +688,9 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "Matrices and heatmaps",
+   "Statistical charts"
   ],
   "Interaction": [
    "Exploration and filtering",
@@ -884,7 +896,8 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "Temporal and flow views"
   ],
   "Interaction": [
    "Exploration and filtering"
@@ -1144,7 +1157,9 @@
    "Multivariate indicators"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "SOM and projections",
+   "Statistical charts"
   ],
   "Interaction": [
    "Comparison",
@@ -1349,7 +1364,8 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Dashboards"
+   "Dashboards",
+   "Statistical charts"
   ],
   "Interaction": [
    "Exploration and filtering"
@@ -1675,7 +1691,10 @@
    "Exploration and filtering",
    "Steering models or rules"
   ],
-  "Analytics": [],
+  "Analytics": [
+   "Anomaly detection",
+   "Graph mining"
+  ],
   "Evaluation": [
    "Case study",
    "Expert interview"
@@ -1912,7 +1931,10 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "SOM and projections",
+   "Temporal and flow views",
+   "Multivariate glyphs"
   ],
   "Interaction": [
    "Exploration and filtering",
@@ -2268,7 +2290,8 @@
    "Multivariate indicators"
   ],
   "Visualization": [
-   "Dashboards"
+   "Dashboards",
+   "Statistical charts"
   ],
   "Interaction": [
    "Static"
@@ -2344,7 +2367,8 @@
    "Multivariate indicators"
   ],
   "Visualization": [
-   "Dashboards"
+   "Dashboards",
+   "Statistical charts"
   ],
   "Interaction": [
    "Static"
@@ -2441,7 +2465,10 @@
   "Data": [
    "On-chain data"
   ],
-  "Visualization": [],
+  "Visualization": [
+   "Node-link diagrams",
+   "Temporal and flow views"
+  ],
   "Interaction": [
    "Exploration and filtering"
   ],
@@ -2490,7 +2517,10 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "Temporal and flow views",
+   "Multivariate glyphs",
+   "Statistical charts"
   ],
   "Interaction": [
    "Exploration and filtering"
@@ -2584,7 +2614,8 @@
    "Multivariate indicators"
   ],
   "Visualization": [
-   "Dashboards"
+   "Dashboards",
+   "Statistical charts"
   ],
   "Interaction": [
    "Static"
@@ -2629,7 +2660,9 @@
    "Multivariate indicators"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Coordinated multiple views",
+   "SOM and projections",
+   "Statistical charts"
   ],
   "Interaction": [
    "Exploration and filtering"
@@ -2868,7 +2901,8 @@
    "Anti-money laundering and illicit-flow tracing"
   ],
   "Data": [
-   "Networks"
+   "Networks",
+   "On-chain data"
   ],
   "Visualization": [
    "Temporal and flow views"
@@ -3119,7 +3153,9 @@
    "Node-link diagrams",
    "Temporal and flow views"
   ],
-  "Interaction": [],
+  "Interaction": [
+   "Static"
+  ],
   "Analytics": [
    "None"
   ],
@@ -3450,7 +3486,9 @@
    "Multivariate indicators"
   ],
   "Visualization": [
-   "Dashboards"
+   "Dashboards",
+   "Matrices and heatmaps",
+   "Statistical charts"
   ],
   "Interaction": [
    "Static"
@@ -3795,7 +3833,10 @@
    "Transactions and payments"
   ],
   "Visualization": [
-   "Coordinated multiple views"
+   "Node-link diagrams",
+   "Coordinated multiple views",
+   "Temporal and flow views",
+   "Matrices and heatmaps"
   ],
   "Interaction": [
    "Exploration and filtering"
