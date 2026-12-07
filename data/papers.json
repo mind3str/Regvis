@@ -545,6 +545,56 @@
   "ThumbnailFigure": "Fig. 9"
  },
  {
+  "ID": "C02887",
+  "CitationKey": "bao2023btc",
+  "Title": "BTC-Shadow: an analysis and visualization system for exposing implicit behaviors in Bitcoin transaction graphs",
+  "Authors": [
+   "Bao Fu Ding",
+   "Wei Ren",
+   "Yuexin Xiang",
+   "Weimao Liu",
+   "Tianqing Zhu",
+   "Yi Cheng Ren",
+   "Kim‐Kwang Raymond Choo"
+  ],
+  "Year": 2023,
+  "Venue": "Frontiers of Computer Science",
+  "DOI": "10.1007/s11704-023-2531-0",
+  "Link": "https://doi.org/10.1007/s11704-023-2531-0",
+  "Section": "",
+  "Level": [
+   "Supervision of emerging finance"
+  ],
+  "Task": [
+   "Anti-money laundering and illicit-flow tracing"
+  ],
+  "Data": [
+   "On-chain data"
+  ],
+  "Visualization": [
+   "Node-link diagrams"
+  ],
+  "Interaction": [
+   "Exploration and filtering"
+  ],
+  "Analytics": [
+   "Graph mining"
+  ],
+  "Evaluation": [
+   "Case study"
+  ],
+  "Collaborator": [
+   "None reported"
+  ],
+  "Community": [
+   "Other computing"
+  ],
+  "Bibtex": "@article{bao2023btc, title={{BTC-Shadow: an analysis and visualization system for exposing implicit behaviors in Bitcoin transaction graphs}}, volume={17}, ISSN={2095-2236}, DOI={10.1007/s11704-023-2531-0}, number={6}, journal={Frontiers of Computer Science}, publisher={Springer Science and Business Media LLC}, author={Bao, Ding and Ren, Wei and Xiang, Yuexin and Liu, Weimao and Zhu, Tianqing and Ren, Yi and Choo, Kim-Kwang Raymond}, year={2023} }",
+  "Thumbnail": "thumbnails/C02887.png",
+  "ThumbnailSource": "placeholder",
+  "ThumbnailFigure": ""
+ },
+ {
   "ID": "C02772",
   "CitationKey": "zhou2023fraudauditor",
   "Title": "FraudAuditor: A Visual Analytics Approach for Collusive Fraud in Health Insurance",
@@ -3240,6 +3290,50 @@
   "ThumbnailFigure": "Fig. 3"
  },
  {
+  "ID": "C04218",
+  "CitationKey": "sarlin2013data",
+  "Title": "Data and dimension reduction for visual financial performance analysis",
+  "Authors": [
+   "Peter Sarlin"
+  ],
+  "Year": 2013,
+  "Venue": "Information Visualization",
+  "DOI": "10.1177/1473871613504102",
+  "Link": "https://doi.org/10.1177/1473871613504102",
+  "Section": "",
+  "Level": [
+   "Microprudential supervision and compliance"
+  ],
+  "Task": [
+   "Credit risk and bank supervision"
+  ],
+  "Data": [
+   "Multivariate indicators"
+  ],
+  "Visualization": [
+   "SOM and projections"
+  ],
+  "Interaction": [
+   "Static"
+  ],
+  "Analytics": [
+   "Clustering"
+  ],
+  "Evaluation": [
+   "Case study"
+  ],
+  "Collaborator": [
+   "None reported"
+  ],
+  "Community": [
+   "Visualization"
+  ],
+  "Bibtex": "@article{sarlin2013data, title={{Data and dimension reduction for visual financial performance analysis}}, volume={14}, ISSN={1473-8724}, DOI={10.1177/1473871613504102}, number={2}, journal={Information Visualization}, publisher={SAGE Publications}, author={Sarlin, Peter}, year={2013}, pages={148–167} }",
+  "Thumbnail": "thumbnails/C04218.png",
+  "ThumbnailSource": "figure image",
+  "ThumbnailFigure": "Fig. 2"
+ },
+ {
   "ID": "C04217",
   "CitationKey": "sarlin2013decomposing",
   "Title": "Decomposing the global financial crisis: A Self-Organizing Time Map",
@@ -3377,6 +3471,56 @@
   "Thumbnail": "thumbnails/C04197.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Dashboard, panels A–B"
+ },
+ {
+  "ID": "C04192",
+  "CitationKey": "vonlandesberger2013visual",
+  "Title": "Visual analysis of contagion in networks",
+  "Authors": [
+   "Tatiana von Landesberger",
+   "Simon Diel",
+   "Sebastian Bremm",
+   "Dieter W. Fellner"
+  ],
+  "Year": 2013,
+  "Venue": "Information Visualization",
+  "DOI": "10.1177/1473871613487087",
+  "Link": "https://doi.org/10.1177/1473871613487087",
+  "Section": "",
+  "Level": [
+   "Macroprudential oversight"
+  ],
+  "Task": [
+   "Systemic risk and contagion"
+  ],
+  "Data": [
+   "Networks"
+  ],
+  "Visualization": [
+   "Node-link diagrams",
+   "Coordinated multiple views"
+  ],
+  "Interaction": [
+   "Comparison",
+   "What-if simulation"
+  ],
+  "Analytics": [
+   "Graph mining",
+   "Statistical models"
+  ],
+  "Evaluation": [
+   "Case study"
+  ],
+  "Collaborator": [
+   "None reported"
+  ],
+  "Community": [
+   "Visualization"
+  ],
+  "Bibtex": "@article{vonlandesberger2013visual, title={{Visual analysis of contagion in networks}}, volume={14}, ISSN={1473-8724}, DOI={10.1177/1473871613487087}, number={2}, journal={Information Visualization}, publisher={SAGE Publications}, author={Von Landesberger, Tatiana and Diel, Simon and Bremm, Sebastian and Fellner, Dieter W}, year={2013}, pages={93–110} }",
+  "Thumbnail": "thumbnails/C04192.png",
+  "ThumbnailSource": "figure image",
+  "ThumbnailFigure": "Fig. 4"
  },
  {
   "ID": "C04244",
