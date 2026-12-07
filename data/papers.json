@@ -1591,7 +1591,7 @@
   "Community": [
    "Visualization"
   ],
-  "Bibtex": "@article{aleite2020neva, title={{NEVA: Visual Analytics to Identify Fraudulent Networks}}, volume={39}, ISSN={1467-8659}, DOI={10.1111/cgf.14042}, number={6}, journal={Computer Graphics Forum}, publisher={Wiley}, author={A. Leite, Roger and Gschwandtner, Theresia and Miksch, Silvia and Gstrein, Erich and Kuntner, Johannes}, year={2020}, pages={344–359} }",
+  "Bibtex": "@article{aleite2020neva, title={{NEVA: Visual Analytics to Identify Fraudulent Networks}}, volume={39}, ISSN={1467-8659}, DOI={10.1111/cgf.14042}, number={6}, journal={Computer Graphics Forum}, publisher={Wiley}, author={Leite, Roger A. and Gschwandtner, Theresia and Miksch, Silvia and Gstrein, Erich and Kuntner, Johannes}, year={2020}, pages={344–359} }",
   "Thumbnail": "thumbnails/C03571.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Fig. 2"
@@ -2202,7 +2202,7 @@
   "Community": [
    "Visualization"
   ],
-  "Bibtex": "@article{yue2018bitextract,\n  title={Bitextract: Interactive visualization for extracting bitcoin exchange intelligence},\n  author={Yue, Xuanwu and Shu, Xinhuan and Zhu, Xinyu and Du, Xinnan and Yu, Zheqing and Papadopoulos, Dimitrios and Liu, Siyuan},\n  journal={IEEE transactions on visualization and computer graphics},\n  volume={25},\n  number={1},\n  pages={162--171},\n  year={2018},\n  publisher={IEEE},\n  doi = {10.1109/TVCG.2018.2864814}\n}",
+  "Bibtex": "@article{yue2018bitextract,\n  title={{BitExTract}: Interactive Visualization for Extracting {Bitcoin} Exchange Intelligence},\n  author={Yue, Xuanwu and Shu, Xinhuan and Zhu, Xinyu and Du, Xinnan and Yu, Zheqing and Papadopoulos, Dimitrios and Liu, Siyuan},\n  journal={IEEE Transactions on Visualization and Computer Graphics},\n  volume={25},\n  number={1},\n  pages={162--171},\n  year={2018},\n  publisher={IEEE},\n  doi = {10.1109/TVCG.2018.2864814}\n}",
   "Thumbnail": "thumbnails/C03943.png",
   "ThumbnailSource": "panels",
   "ThumbnailFigure": "Fig. 1"
@@ -2283,7 +2283,8 @@
    "Macroprudential oversight"
   ],
   "Task": [
-   "Systemic risk and contagion"
+   "Systemic risk and contagion",
+   "Financial stability monitoring and early warning"
   ],
   "Data": [
    "Market time series",
@@ -2308,7 +2309,7 @@
   "Community": [
    "Finance, economics and accounting"
   ],
-  "Bibtex": "@misc{alfranseder2018indicators, title={{Indicators for the Monitoring of Central Counterparties in the EU}}, ISSN={1556-5068}, DOI={10.2139/ssrn.3723344}, publisher={Elsevier BV}, author={Alfranseder, Emanuel and Fiedor, Pawel and Lapschies, Sarah and Orszaghova, Lucia and Sobolewski, Paweł}, year={2018},\n  howpublished = {SSRN working paper}\n}",
+  "Bibtex": "@techreport{alfranseder2018indicators, title={{Indicators for the Monitoring of Central Counterparties in the EU}}, DOI={10.2849/34600}, institution={European Systemic Risk Board}, type={ESRB Occasional Paper}, number={14}, author={Alfranseder, Emanuel and Fiedor, Pawe{\\l} and Lapschies, Sarah and Orszaghova, Lucia and Sobolewski, Pawe{\\l}}, year={2018}\n}",
   "Thumbnail": "thumbnails/C03905.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Chart 5"
@@ -2538,7 +2539,7 @@
   "Community": [
    "Visualization"
   ],
-  "Bibtex": "@article{leite2017eva,\n  title={Eva: Visual analytics to identify fraudulent events},\n  author={Leite, Roger A and Gschwandtner, Theresia and Miksch, Silvia and Kriglstein, Simone and Pohl, Margit and Gstrein, Erich and Kuntner, Johannes},\n  journal={IEEE transactions on visualization and computer graphics},\n  volume={24},\n  number={1},\n  pages={330--339},\n  year={2017},\n  publisher={IEEE},\n  doi = {10.1109/TVCG.2017.2744758}\n}",
+  "Bibtex": "@article{leite2017eva,\n  title={{EVA}: Visual Analytics to Identify Fraudulent Events},\n  author={Leite, Roger A and Gschwandtner, Theresia and Miksch, Silvia and Kriglstein, Simone and Pohl, Margit and Gstrein, Erich and Kuntner, Johannes},\n  journal={IEEE Transactions on Visualization and Computer Graphics},\n  volume={24},\n  number={1},\n  pages={330--339},\n  year={2017},\n  publisher={IEEE},\n  doi = {10.1109/TVCG.2017.2744758}\n}",
   "Thumbnail": "thumbnails/C04006.png",
   "ThumbnailSource": "panels",
   "ThumbnailFigure": "Fig. 1"
@@ -2608,7 +2609,8 @@
    "Macroprudential oversight"
   ],
   "Task": [
-   "Systemic risk and contagion"
+   "Systemic risk and contagion",
+   "Financial stability monitoring and early warning"
   ],
   "Data": [
    "Multivariate indicators"
@@ -2685,51 +2687,6 @@
   "ThumbnailFigure": "Fig. 1"
  },
  {
-  "ID": "C04043",
-  "CitationKey": "huang2016systemic",
-  "Title": "Systemic Risk in Real Time: A Risk Dashboard for Central Clearing Parties (CCPs)",
-  "Authors": [
-   "Wenqian Huang"
-  ],
-  "Year": 2016,
-  "Venue": "SSRN Electronic Journal",
-  "DOI": "10.2139/ssrn.2886167",
-  "Link": "https://doi.org/10.2139/ssrn.2886167",
-  "Section": "",
-  "Level": [
-   "Macroprudential oversight"
-  ],
-  "Task": [
-   "Systemic risk and contagion"
-  ],
-  "Data": [
-   "Market time series"
-  ],
-  "Visualization": [
-   "Temporal and flow views",
-   "Statistical charts"
-  ],
-  "Interaction": [
-   "Static"
-  ],
-  "Analytics": [
-   "None"
-  ],
-  "Evaluation": [
-   "None reported"
-  ],
-  "Collaborator": [
-   "Regulators and public authorities"
-  ],
-  "Community": [
-   "Finance, economics and accounting"
-  ],
-  "Bibtex": "@misc{huang2016systemic, title={{Systemic Risk in Real Time: A Risk Dashboard for Central Clearing Parties (CCPs)}}, ISSN={1556-5068}, DOI={10.2139/ssrn.2886167}, publisher={Elsevier BV}, author={Huang, Wenqian}, year={2016},\n  howpublished = {SSRN working paper}\n}",
-  "Thumbnail": "thumbnails/C04043.png",
-  "ThumbnailSource": "pdf",
-  "ThumbnailFigure": "Fig. 2(a)"
- },
- {
   "ID": "C04040",
   "CitationKey": "FLOOD2016180",
   "Title": "The application of visual analytics to financial stability monitoring",
@@ -2757,6 +2714,7 @@
    "Node-link diagrams",
    "Dashboards",
    "Temporal and flow views",
+   "Matrices and heatmaps",
    "Maps"
   ],
   "Interaction": [
@@ -2774,7 +2732,7 @@
   "Community": [
    "Finance, economics and accounting"
   ],
-  "Bibtex": "@article{FLOOD2016180,\ntitle = \"The application of visual analytics to financial stability monitoring\",\njournal = \"Journal of Financial Stability\",\nvolume = \"27\",\npages = \"180 - 197\",\nyear = \"2016\",\nissn = \"1572-3089\",\ndoi = \"https://doi.org/10.1016/j.jfs.2016.01.006\",\nurl = \"http://www.sciencedirect.com/science/article/pii/S1572308916000073\",\nauthor = \"Mark D. Flood and Victoria L. Lemieux and Margaret Varga and B.L. William Wong\",\nkeywords = \"Financial stability, Macroprudential supervision, Monitoring, Systemic risk, Visual analytics\"\n}",
+  "Bibtex": "@article{FLOOD2016180,\ntitle = \"The application of visual analytics to financial stability monitoring\",\njournal = \"Journal of Financial Stability\",\nvolume = \"27\",\npages = \"180--197\",\nyear = \"2016\",\nissn = \"1572-3089\",\ndoi = \"10.1016/j.jfs.2016.01.006\",\nauthor = \"Mark D. Flood and Victoria L. Lemieux and Margaret Varga and B.L. William Wong\",\nkeywords = \"Financial stability, Macroprudential supervision, Monitoring, Systemic risk, Visual analytics\"\n}",
   "Thumbnail": "thumbnails/C04040.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Fig. 9"
@@ -2825,7 +2783,7 @@
   "Community": [
    "Other computing"
   ],
-  "Bibtex": "@article{mcginn2016visualizing,\n  title={Visualizing dynamic bitcoin transaction patterns},\n  author={McGinn, Dan and Birch, David and Akroyd, David and Molina-Solana, Miguel and Guo, Yike and Knottenbelt, William J},\n  journal={Big data},\n  volume={4},\n  number={2},\n  pages={109--119},\n  year={2016},\n  publisher={Mary Ann Liebert, Inc. 140 Huguenot Street, 3rd Floor New Rochelle, NY 10801 USA},\n  doi = {10.1089/big.2015.0056}\n}",
+  "Bibtex": "@article{mcginn2016visualizing,\n  title={Visualizing Dynamic {Bitcoin} Transaction Patterns},\n  author={McGinn, Dan and Birch, David and Akroyd, David and Molina-Solana, Miguel and Guo, Yike and Knottenbelt, William J},\n  journal={Big Data},\n  volume={4},\n  number={2},\n  pages={109--119},\n  year={2016},\n  publisher={Mary Ann Liebert, Inc. 140 Huguenot Street, 3rd Floor New Rochelle, NY 10801 USA},\n  doi = {10.1089/big.2015.0056}\n}",
   "Thumbnail": "thumbnails/C04032.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Fig. 4"
@@ -2923,7 +2881,7 @@
   "Community": [
    "Visualization"
   ],
-  "Bibtex": "@inproceedings{di2015bitconeview,\n  title={Bitconeview: visualization of flows in the bitcoin transaction graph},\n  author={Di Battista, Giuseppe and Di Donato, Valentino and Patrignani, Maurizio and Pizzonia, Maurizio and Roselli, Vincenzo and Tamassia, Roberto},\n  booktitle={2015 IEEE Symposium on Visualization for Cyber Security (VizSec)},\n  pages={1--8},\n  year={2015},\n  organization={IEEE},\n  doi = {10.1109/VIZSEC.2015.7312773}\n}",
+  "Bibtex": "@inproceedings{di2015bitconeview,\n  title={{BitConeView}: Visualization of Flows in the {Bitcoin} Transaction Graph},\n  author={Di Battista, Giuseppe and Di Donato, Valentino and Patrignani, Maurizio and Pizzonia, Maurizio and Roselli, Vincenzo and Tamassia, Roberto},\n  booktitle={2015 IEEE Symposium on Visualization for Cyber Security (VizSec)},\n  pages={1--8},\n  year={2015},\n  organization={IEEE},\n  doi = {10.1109/VIZSEC.2015.7312773}\n}",
   "Thumbnail": "thumbnails/C04119.png",
   "ThumbnailSource": "panels",
   "ThumbnailFigure": "Fig. 1"
@@ -3119,7 +3077,7 @@
   "Community": [
    "Other computing"
   ],
-  "Bibtex": "@inbook{carminati2014banksealer, title={{BankSealer: An Online Banking Fraud Analysis and Decision Support System}}, ISBN={9783642554155}, ISSN={1868-422X}, DOI={10.1007/978-3-642-55415-5_32}, booktitle={ICT Systems Security and Privacy Protection}, publisher={Springer Berlin Heidelberg}, author={Carminati, Michele and Caron, Roberto and Maggi, Federico and Epifani, Ilenia and Zanero, Stefano}, year={2014}, pages={380–394} }",
+  "Bibtex": "@inproceedings{carminati2014banksealer, title={{BankSealer: An Online Banking Fraud Analysis and Decision Support System}}, ISBN={9783642554155}, ISSN={1868-422X}, DOI={10.1007/978-3-642-55415-5_32}, booktitle={ICT Systems Security and Privacy Protection: 29th IFIP TC 11 International Conference, SEC 2014}, series={IFIP Advances in Information and Communication Technology}, volume={428}, publisher={Springer Berlin Heidelberg}, author={Carminati, Michele and Caron, Roberto and Maggi, Federico and Epifani, Ilenia and Zanero, Stefano}, year={2014}, pages={380–394} }",
   "Thumbnail": "thumbnails/C04184.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Fig. 1"
@@ -3270,7 +3228,7 @@
   "Community": [
    "Visualization"
   ],
-  "Bibtex": "@article{xie2014vaet,\n  title={VAET: A visual analytics approach for e-transactions time-series},\n  author={Xie, Cong and Chen, Wei and Huang, Xinxin and Hu, Yueqi and Barlowe, Scott and Yang, Jing},\n  journal={IEEE transactions on visualization and computer graphics},\n  volume={20},\n  number={12},\n  pages={1743--1752},\n  year={2014},\n  publisher={IEEE},\n  doi = {10.1109/TVCG.2014.2346913}\n}",
+  "Bibtex": "@article{xie2014vaet,\n  title={{VAET}: A Visual Analytics Approach for E-Transactions Time-Series},\n  author={Xie, Cong and Chen, Wei and Huang, Xinxin and Hu, Yueqi and Barlowe, Scott and Yang, Jing},\n  journal={IEEE Transactions on Visualization and Computer Graphics},\n  volume={20},\n  number={12},\n  pages={1743--1752},\n  year={2014},\n  publisher={IEEE},\n  doi = {10.1109/TVCG.2014.2346913}\n}",
   "Thumbnail": "thumbnails/C04521.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Fig. 1"
@@ -3505,7 +3463,7 @@
   "Community": [
    "Finance, economics and accounting"
   ],
-  "Bibtex": "@misc{blancher2013systemic, title={{Systemic Risk Monitoring (“SysMo”) Toolkit—A User Guide}}, DOI={10.5089/9781484383438.001.a001}, publisher={International Monetary Fund (IMF)}, author={Blancher, Nicolas and Mitra, Srobona and Morsy, Hanan and Otani, Akira and Severo, Tiago and Valderrama, Laura},\n  year = {2013}\n}",
+  "Bibtex": "@techreport{blancher2013systemic, title={{Systemic Risk Monitoring (``SysMo'') Toolkit---A User Guide}}, DOI={10.5089/9781484383438.001}, institution={International Monetary Fund}, type={IMF Working Paper}, number={WP/13/168}, author={Blancher, Nicolas and Mitra, Srobona and Morsy, Hanan and Otani, Akira and Severo, Tiago and Valderrama, Laura},\n  year = {2013}\n}",
   "Thumbnail": "thumbnails/C04197.png",
   "ThumbnailSource": "pdf",
   "ThumbnailFigure": "Dashboard, panels A–B"
@@ -3732,7 +3690,6 @@
    "Multivariate indicators"
   ],
   "Visualization": [
-   "Node-link diagrams",
    "Multivariate glyphs",
    "Statistical charts"
   ],
@@ -4015,7 +3972,7 @@
   "Community": [
    "Visualization"
   ],
-  "Bibtex": "@inproceedings{chang2007wirevis,\n  title={Wirevis: Visualization of categorical, time-varying data from financial transactions},\n  author={Chang, Remco and Ghoniem, Mohammad and Kosara, Robert and Ribarsky, William and Yang, Jing and Suma, Evan and Ziemkiewicz, Caroline and Kern, Daniel and Sudjianto, Agus},\n  booktitle={Visual Analytics Science and Technology, 2007. VAST 2007. IEEE Symposium on},\n  pages={155--162},\n  year={2007},\n  organization={IEEE},\n  doi = {10.1109/VAST.2007.4389009}\n}",
+  "Bibtex": "@inproceedings{chang2007wirevis,\n  title={{WireVis}: Visualization of Categorical, Time-Varying Data from Financial Transactions},\n  author={Chang, Remco and Ghoniem, Mohammad and Kosara, Robert and Ribarsky, William and Yang, Jing and Suma, Evan and Ziemkiewicz, Caroline and Kern, Daniel and Sudjianto, Agus},\n  booktitle={IEEE Symposium on Visual Analytics Science and Technology (VAST)},\n  pages={155--162},\n  year={2007},\n  organization={IEEE},\n  doi = {10.1109/VAST.2007.4389009}\n}",
   "Thumbnail": "thumbnails/C04393.png",
   "ThumbnailSource": "panels",
   "ThumbnailFigure": "Fig. 2"
